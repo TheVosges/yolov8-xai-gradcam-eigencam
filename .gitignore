@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.idea/
+.vscode/
+*.pt
+*.pkl
+*.rar
+*.zip
+instances_train2017.json
+.env
